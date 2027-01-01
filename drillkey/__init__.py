@@ -1,0 +1,1 @@
+"""DRILLKEY local password-auditing application."""
